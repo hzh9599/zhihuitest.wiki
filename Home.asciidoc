@@ -1,0 +1,2 @@
+Welcome to the zhihuitest wiki!
+尝试使用gitlab管理资料信息
